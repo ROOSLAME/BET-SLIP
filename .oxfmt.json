@@ -1,0 +1,7 @@
+{
+  "singleQuote": true,
+  "semi": false,
+  "sortTailwindcss": {
+    "stylesheet": "./src/index.css"
+  }
+}
