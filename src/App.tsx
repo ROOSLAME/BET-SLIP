@@ -411,12 +411,6 @@ function App() {
               className="relative flex h-[40px] items-center justify-between bg-[#050605] px-[27px] font-[Arial,sans-serif] text-white"
               aria-label={`Phone status: ${displayTime}, full signal, Wi-Fi, battery ${battery} percent`}
             >
-              <div
-                className="absolute left-1/2 top-1/2 h-[26px] w-[110px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/[0.04] bg-black"
-                aria-hidden="true"
-              >
-                <span className="absolute right-[10px] top-1/2 h-[7px] w-[7px] -translate-y-1/2 rounded-full bg-[#111923]" />
-              </div>
               <span className="ml-[5px] text-[14px] leading-none font-semibold tracking-[-0.3px]">
                 {displayTime}
               </span>
