@@ -2,9 +2,8 @@ name: Deploy GitHub Pages
 
 on:
   push:
-    branches: [main]
-    paths:
-      - 'dist/**'
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
